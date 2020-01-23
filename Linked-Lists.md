@@ -2,8 +2,10 @@
  it's a sequence of Nodes that are connected/linked to each other that mean  that each Node references the next Node in the link. it's just depend on the next value 
  it's have two types singly and doubly .
 
-** singly mean that there is only one reference 
-** doubly mean there are two reference
+* singly : 
+mean that there is only one reference 
+* doubly : 
+mean there are two reference
  
 The biggest differentiation between arrays and linked lists is the way that they use memory in our machines.
 ###  Big O Notation
