@@ -1,3 +1,4 @@
-REST is acronym for REpresentational State Transfer. In layman’s terms, is a means by which we can reference, manipulate, and transfer state. Rest uses a common set of methods (called “verbs”) to operate on the state of a resource (“noun”), generally using HTTP as the transfer protocol.
-
-A “RESTful Endpoint” is a URI that identifies the resource. When addressed with a proper method, you are able to effect state. In normal terms, this means “Performing CRUD operations over HTTP”
+I read about HTTP ( Hyper Text Transfer Protocol) it's request-response application 
+ so we have http request and http response I read that their are similar to each other in formatted :  text and transferred using TCPand  second line  that contain headers of keys and values . the mean different is in first line  for example for Req :  The first line of the request contains the METHOD, URL, and HTTP VERSION 
+for Res : The first line of the response contains the HTTP VERSION, STATUS CODE, and STATUS MESSAGE
+REST is for Representational State Transfer
