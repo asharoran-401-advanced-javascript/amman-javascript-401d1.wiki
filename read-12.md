@@ -1,5 +1,9 @@
-Application spawns the “Login Using xxx” window, asking for specific permissions
-User Agrees to allow this to happen
-Remote service (i.e. Google) contacts the application with a one-time-use Code
-The application calls back to a special address on the remote service to exchange that Code for a Token
-Once the token has been granted, the application will then be able to contact the remote service, using that Token to access information on behalf of the user
+## OAuth
+ serves as a way to give users the ability to grant application access to services, without giving the application their password. it's work as series of handshakes by asking the user to login to some remote server  then it's will start the authorization process by this steps :the app ask the user to login 2- the user agree 3- and the server start connect the app with one time use (Code)then 4- the app CB exchange the (code ) to (token)
+
+there is something call
+ ### Access Code
+ that you can make it  you need to provide an <a> tag that will take them to the service’s authorization page.
+
+### access token 
+Once you have this code, you can exchange it for an access token by making a POST request to the authorization server 
