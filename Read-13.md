@@ -1,4 +1,4 @@
-#### Bearer Token
+### Bearer Token
 s are encoded JSON objects that “bear” or “contain” enough information for the server to assert that any client request that presents a valid token must have originated from a client that has previously authenticated themselves using either Basic or OAuth. 
 
 * Bearer Tokens are sent to the user/client after the initial signin process has completed.
