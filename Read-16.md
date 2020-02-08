@@ -1,6 +1,4 @@
-Everything in JS is an object
-Most actions in JS are event driven
-UI Events
-Express Routes
-(soon) Model Lifecycle Hooks
-(later) React … everything
+## Event-Driven Programming 
+is a logical pattern that we can choose to confine our programming within to avoid issues of complexity and collision. In this article we’re going to go over how Event-Driven Programming works and how we can make the best use of it in our Node.js projects.
+
+Every time you interact with a webpage through it’s user interface, an event is happening. When you click a button a click event is triggered. When you press a key a keydown event is triggered. These events have associated functions that, when triggered, are executed to make a change to the user interface in some way
