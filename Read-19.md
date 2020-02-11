@@ -1,4 +1,4 @@
-##The Queue server 
+## The Queue server 
 is tasked with receiving any published message and then distributing it out to all connected and subscribed clients. It must further ensure that subscribed clients can “catch up” and pull down any messages that they might have missed during a period of disconnection with the server
 
 ### A true “Queue” 
