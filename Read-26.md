@@ -1,0 +1,1 @@
+As a component-based system, React does an awful lot for us, principally, it gets out of the way and makes it EASY to implement your application the way you see it, using familiar tools
