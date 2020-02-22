@@ -1,1 +1,14 @@
-As a component-based system, React does an awful lot for us, principally, it gets out of the way and makes it EASY to implement your application the way you see it, using familiar tools
+## React:
+ is a JavaScript library for building user interfaces. React is used to build single-page applications. React allows us to create reusable UI components
+
+JSX looks like markup, but it’s actually Javascript. If you had to code it out, you wouldn’t
+
+import React from 'react'
+import ReactDOM from 'react-dom'
+class Hello extends React.Component {
+  render () {
+    return <div className='message-box'>
+      Hello {this.props.name}
+    </div>
+  }
+}
