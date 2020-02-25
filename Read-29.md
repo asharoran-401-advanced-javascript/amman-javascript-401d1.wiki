@@ -4,3 +4,5 @@ Using react-router, you can easily toggle the visibility of components (or even 
 import { Route } from 'react-router-dom';
 
 To use Browser Router properly, you eliminate your use of <a> tags and instead use it’s built-in <Link> component.
+
+In practice, then, use the router component to look at either / or /stuff and based on that, displaying either the Home or the List component…
